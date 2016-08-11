@@ -1,7 +1,7 @@
 # idea 启动zookeeper 源码工程方法。
 *  sudo apt-get install ant
 *  进入zookeeper解压后的目录。
-   cd /home/work/zookeeper-trunk/
+    cd /home/work/zookeeper-trunk/
 
 *  执行 ant eclipse
   需要5-6分钟
